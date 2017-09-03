@@ -42,6 +42,10 @@ Voilà, si vous êtes intéressés, surveillez bien les forums en attente de la 
 
 Au plaisir !
 
+## A passer en post-it
+
+- https://openclassrooms.com/forum/sujet/club-de-lecture-de-la-communaute-openclassroom-10
+
 # annonce pour le choix du livre
 
 # annonce pour le choix de la date
