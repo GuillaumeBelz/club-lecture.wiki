@@ -45,6 +45,7 @@ Au plaisir !
 ## A passer en post-it
 
 - [ ] https://openclassrooms.com/forum/sujet/club-de-lecture-de-la-communaute-openclassroom-10
+- [ ] https://openclassrooms.com/forum/sujet/club-de-lecture-de-la-communaute-openclassroom-11
 
 # annonce pour le choix du livre
 
