@@ -13,4 +13,15 @@
 
 # annonce pour le choix du livre
 
+Bonjour,
+
+L'étape suivante pour le club de lecture est de choisir un livre. Ce livre va être choisi par 
+la communauté, en respectant les contraintes indiquées lors de l'annonce.
+
+Pour cela, je vous invite à proposer des livres dans cette discussion ou sur le discord de
+la communauté openclassrooms : https://discord.gg/x6db2yz (dans le canal `club-de-lecture`).
+Dans une semaine, un vote sera lancée et vous pourrez choisir le livre que vous souhaitez.
+
+Merci.
+
 # annonce pour le choix de la date
