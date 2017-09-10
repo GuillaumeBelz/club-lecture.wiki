@@ -22,6 +22,9 @@ Pour cela, je vous invite à proposer des livres dans cette discussion ou sur le
 la communauté openclassrooms : https://discord.gg/x6db2yz (dans le canal `club-de-lecture`).
 Dans une semaine, un vote sera lancée et vous pourrez choisir le livre que vous souhaitez.
 
+De plus, il faut choisir la date et heure de la semaine pour le club de lecture. Le vote pour
+cela se passe à l'adresse suivante : xxx.
+
 Merci.
 
 # annonce pour le choix de la date
