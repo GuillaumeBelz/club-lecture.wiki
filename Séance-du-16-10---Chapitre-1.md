@@ -19,7 +19,7 @@ Le but de ce chapitre est de commencer à répondre à la question "qu'est ce qu
 
  - pourquoi aura-t-on toujours besoin de code ?
  - que le coût du désordre ?
- - qu'est ce qu'un code propre ?
+ - qu'est-ce qui caractérise un code propre ?
 
 ## Il y aura toujours du code :
 
