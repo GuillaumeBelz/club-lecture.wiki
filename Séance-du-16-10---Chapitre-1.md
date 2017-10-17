@@ -101,6 +101,9 @@ Addedum de discussion : l'UML (ou formalisme équivalent) n'est pas toujours ada
 Apprentissage : projet jetable, problème pour acquérir de la compétence sur la maintenance de projet.
 Nécessité de formation personnalisées pour former les gens au plus près et ne pas les lâcher complètement dans la nature avec un faux sentiment de compréhension.
 
+Problématique de l'enseignement "classique" vs les formations internet : impossible de créer et suivre des 
+projets sur le long terme. C'est possible sur les formation internet, mais pas souvent fait.
+
 ## Autres questions non abordées :
 
 **Opposition entre code efficace vs premature optimisation**
