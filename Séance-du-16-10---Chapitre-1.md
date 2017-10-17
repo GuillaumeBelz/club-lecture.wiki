@@ -103,10 +103,21 @@ Nécessité de formation personnalisées pour former les gens au plus près et n
 
 ## Autres questions non abordées :
 
-- opposition entre code efficace vs premature optimisation?
-- le langage était adapté au problème (Ward Cunningham). 
-- regles dans vos projets?
-- faciliter a respecter ?
+**Opposition entre code efficace vs premature optimisation**
+
+Certains experts cités dans ce premier chapitre indiquent que pour eux, un code propre est un code efficace.
+L'idée est qu'un code qui est déjà optimal n'aura pas besoin d'être modifié et donc demandera moins de maintenance.
+
+Est-ce que cette idée de code optimial ne s'oppose pas au problème de _premature optimisation_ ?
+
+**Choix du langage de programmation**
+
+Deux approches sont possibles pour choisir le langage de programmation (mais on peut étendre cette question a tous les choix technologiques sur un projet) :
+
+- utiliser le langage le plus adapté à un problème. Donc potentiellement un langage que l'on ne maîtrise pas.
+- utiliser un langage que l'on maitrise, meme s'il n'est pas le plus adapté à un problème. (Dans la limite du raisonnable, on ne va pas créer un site web en assembleur).
+
+Quel choix feriez-vous et dans quels contextes ?
 
 ## Strawpolls :
 
