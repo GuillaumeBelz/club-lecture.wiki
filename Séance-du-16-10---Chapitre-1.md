@@ -113,7 +113,7 @@ Nécessité de formation personnalisées pour former les gens au plus près et n
 Répondus :
 
 - Pensez-vous que votre propre code est propre ? http://www.strawpoll.me/14162994
-- Est-vous...  http://www.strawpoll.me/14163039
+- Êtes-vous...  http://www.strawpoll.me/14163039
 - C'était cool ? http://www.strawpoll.me/14163936
 
 Non proposé :
